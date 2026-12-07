@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SELECT OUTER | 2030 검증된 브랜드 아우터 큐레이션</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 상단 영역 (PPT Slide 2 구성 반영: 좌측 로그인 / 중앙 사이트이름+회사소개 / 우측 회원가입+계정찾기) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-left">
+        <button type="button" class="btn-outline" id="openLoginBtn">로그인</button>
+      </div>
+
+      <div class="header-center">
+        <a href="index.html" class="brand-logo">SELECT OUTER</a>
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a href="#brand-about" class="nav-link">회사소개</a>
+          <a href="#lineup-section" class="nav-link">소수 정예 아우터</a>
+          <a href="#compare-section" class="nav-link">핵심 스펙 비교</a>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <button type="button" class="btn-primary" id="openSignupBtn">회원가입</button>
+        <button type="button" class="btn-text" id="openFindBtn">계정찾기</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 히어로 / 메인 상품 소개 영역 (PPT Slide 2: 좌측 메인상품이미지 + 우측 메인상품간단소개) -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="main-product-visual">
+          <div class="badge-top">2030 누적 판매 1위 검증 모델</div>
+          <!-- 실제 상품 이미지 교체용 SVG/IMG 컨테이너 -->
+          <img
+            id="mainProductImg"
+            src="images/outer-main.jpeg"
+            alt="메인 추천 아우터 이미지"
+          />
+          <div class="product-selector-tabs" role="tablist" aria-label="엄선 아우터 선택">
+            <button type="button" class="tab-btn active" data-index="0">01. 구스 다운 숏패딩</button>
+            <button type="button" class="tab-btn" data-index="1">02. 발마칸 울 코트</button>
+            <button type="button" class="tab-btn" data-index="2">03. 3-Layer 바람막이</button>
+          </div>
+        </div>
+
+        <div class="main-product-summary">
+          <span class="category-tag" id="productCategory">한파 대비 데일리 · 캐주얼</span>
+          <h1 class="product-title" id="productTitle">노스페이스 1996 에코 눕시 자켓</h1>
+          <p class="product-price" id="productPrice">339,000원</p>
+          <p class="product-desc" id="productDesc">
+            수많은 패딩 중 고민할 필요가 없습니다. 20~30대 재구매율과 보온성 테스트를 통과한
+            가장 실패 없는 겨울 스테디셀러입니다.
+          </p>
+
+          <ul class="spec-highlights" id="productSpecs">
+            <li><strong>선정 이유:</strong> 최근 3시즌 2030 판매량 최상위 스테디셀러</li>
+            <li><strong>적정 기온:</strong> 영하 10℃ ~ 영상 5℃ (700 필파워 구스다운)</li>
+            <li><strong>추천 핏:</strong> 세미 크롭 레귤러핏 (정사이즈 권장)</li>
+          </ul>
+
+          <div class="hero-actions">
+            <a href="detail.html" class="btn-dark" id="detailLinkBtn">상품 상세보기 (광고영상 · 상세페이지)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 회사소개 섹션 (PPT Slide 2 '회사소개' 메뉴 연결) -->
+    <section id="brand-about" class="about-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-label">ABOUT SELECT OUTER</span>
+          <h2>수천 개의 옷 대신, 실패 없는 단 몇 벌만 남겼습니다</h2>
+          <p>
+            단가가 높고 오래 입는 아우터일수록 선택 피로도가 큽니다. SELECT OUTER는
+            20~30대가 가장 많이 구매하고 검증한 브랜드 핵심 아우터만 엄선해 제안하는 큐레이션 스토어입니다.
+          </p>
+        </div>
+
+        <div class="value-cards">
+          <article class="value-card">
+            <h3>01. 데이터 기반 소수 정예</h3>
+            <p>브랜드별 누적 판매량·실착 후기 상위 1% 검증 모델만 입점시킵니다.</p>
+          </article>
+          <article class="value-card">
+            <h3>02. 3분 안에 끝나는 결정</h3>
+            <p>비슷한 상품 수십 개를 비교하는 대신 상황별 대표 3종만 직관적으로 비교합니다.</p>
+          </article>
+          <article class="value-card">
+            <h3>03. 투명한 착용 스펙 공개</h3>
+            <p>보온성, 무게감, 적정 기온, 출근/주말 활용도를 객관적 기준으로 안내합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 소수 정예 라인업 (3종) -->
+    <section id="lineup-section" class="lineup-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-label">CURATED LINEUP</span>
+          <h2>이번 시즌 엄선된 브랜드 아우터 TOP 3</h2>
+        </div>
+
+        <div class="product-cards">
+          <article class="product-card">
+            <div class="card-badge">한파 · 데일리</div>
+            <img src="images/outer-main.jpeg" alt="에코 눕시 자켓" />
+            <div class="card-body">
+              <p class="brand-name">THE NORTH FACE</p>
+              <h3>1996 에코 눕시 자켓</h3>
+              <p class="card-reason">가벼운 무게와 검증된 한파 보온성</p>
+              <div class="card-footer">
+                <span class="price">339,000원</span>
+                <a href="detail.html?item=0" class="card-link">상세페이지 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-badge">출근 · 미니멀</div>
+            <img src="images/outer-coat.jpeg" alt="발마칸 울 코트" />
+            <div class="card-body">
+              <p class="brand-name">INSILENCE</p>
+              <h3>솔리스트 캐시미어 발마칸 코트</h3>
+              <p class="card-reason">출근룩부터 주말 데이트까지 깔끔한 실루엣</p>
+              <div class="card-footer">
+                <span class="price">298,000원</span>
+                <a href="detail.html?item=1" class="card-link">상세페이지 →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="card-badge">간절기 · 기능성</div>
+            <img src="images/outer-shell.jpeg" alt="3-Layer 바람막이" />
+            <div class="card-body">
+              <p class="brand-name">ARC'TERYX</p>
+              <h3>베타 LT 하드쉘 자켓</h3>
+              <p class="card-reason">방풍·방수 성능과 고프코어 데일리 활용도</p>
+              <div class="card-footer">
+                <span class="price">620,000원</span>
+                <a href="detail.html?item=2" class="card-link">상세페이지 →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 아우터 핵심 스펙 비교표 -->
+    <section id="compare-section" class="compare-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="sub-label">QUICK COMPARISON</span>
+          <h2>한눈에 보는 아우터 3종 핵심 비교</h2>
+        </div>
+
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>비교 항목</th>
+                <th>에코 눕시 자켓</th>
+                <th>캐시미어 발마칸 코트</th>
+                <th>베타 LT 하드쉘 자켓</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>추천 상황</th>
+                <td>한파 출퇴근 / 캐주얼 외출</td>
+                <td>오피스룩 / 격식 있는 자리</td>
+                <td>간절기 / 비·바람 부는 날</td>
+              </tr>
+              <tr>
+                <th>보온성</th>
+                <td>★★★★★ (영하 10℃ 이하 대응)</td>
+                <td>★★★★☆ (영하 3℃ ~ 영상 8℃)</td>
+                <td>★★★☆☆ (레이어드 시 사계절)</td>
+              </tr>
+              <tr>
+                <th>무게감</th>
+                <td>매우 가벼움 (약 720g)</td>
+                <td>보통 (약 1,250g)</td>
+                <td>초경량 (약 395g)</td>
+              </tr>
+              <tr>
+                <th>핏 가이드</th>
+                <td>세미 크롭 정사이즈</td>
+                <td>여유 있는 세미 오버핏</td>
+                <td>입체 패턴 레귤러핏</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 하단 Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>SELECT OUTER</strong>
+        <p>20~30대를 위한 검증된 브랜드 아우터 소수 정예 큐레이션 플랫폼</p>
+      </div>
+      <p class="copyright">© 2026 SELECT OUTER. Web Coding Basic Project.</p>
+    </div>
+  </footer>
+
+  <!-- 로그인 / 회원가입 / 계정찾기 모달 -->
+  <div class="modal-backdrop" id="authModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="닫기">×</button>
+      <h3 id="modalTitle">로그인</h3>
+      <p id="modalSubtitle" class="modal-sub">SELECT OUTER 회원 서비스를 이용하세요.</p>
+
+      <form id="authForm">
+        <div class="form-group" id="nameFieldGroup" style="display: none;">
+          <label for="userName">이름</label>
+          <input type="text" id="userName" placeholder="홍길동" />
+        </div>
+        <div class="form-group">
+          <label for="userEmail">이메일 (아이디)</label>
+          <input type="email" id="userEmail" required placeholder="example@email.com" />
+        </div>
+        <div class="form-group" id="pwFieldGroup">
+          <label for="userPw">비밀번호</label>
+          <input type="password" id="userPw" placeholder="비밀번호 입력" />
+        </div>
+        <button type="submit" class="btn-dark full-width" id="modalSubmitBtn">확인</button>
+      </form>
+      <p class="form-feedback" id="formFeedback"></p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
