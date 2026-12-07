@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="480" viewBox="0 0 600 480">
-  <rect width="600" height="480" rx="24" fill="#f1f5f9"/>
-  <path d="M210 110 L260 90 L340 90 L390 110 L445 185 L405 215 L375 170 L375 370 L225 370 L225 170 L195 215 L155 185 Z" fill="#0f172a"/>
-  <line x1="300" y1="90" x2="300" y2="370" stroke="#ffffff" stroke-width="3" stroke-dasharray="6,4"/>
-  <text x="300" y="415" font-family="sans-serif" font-size="22" font-weight="bold" fill="#0f172a" text-anchor="middle">FABRIC & FILL DETAIL</text>
-  <text x="300" y="445" font-family="sans-serif" font-size="14" fill="#475569" text-anchor="middle">고밀도 립스탑 원단 및 충전재 디테일</text>
-</svg>
